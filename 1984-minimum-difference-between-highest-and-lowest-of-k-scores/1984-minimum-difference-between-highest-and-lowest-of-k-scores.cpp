@@ -1,13 +1,29 @@
 class Solution {
 public:
     int minimumDifference(vector<int>& nums, int k) {
+        // int n = nums.size();
+        // sort(nums.begin() , nums.end());
+
+        // int ans = nums[k-1] - nums[0];
+        // for(int i = 0 ; i+k <= n; i++) {
+        //     ans = min(ans , nums[i+k-1] - nums[i]);
+        // }
+        // return ans;
+
         int n = nums.size();
         sort(nums.begin() , nums.end());
-
-        int ans = nums[k-1] - nums[0];
-        for(int i = 0 ; i+k <= n; i++) {
-            ans = min(ans , nums[i+k-1] - nums[i]);
+        int i = 0;
+        int j = k-1;
+        
+        int mini = INT_MAX;
+        
+        while(j < n) {
+            int diff = nums[j] - nums[i];
+            
+            mini = min(mini , diff);
+            i++;
+            j++;
         }
-        return ans;
+        return mini;
     }
 };
