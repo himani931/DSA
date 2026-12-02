@@ -140,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0061-rotate-list](https://github.com/himani931/DSA/tree/master/0061-rotate-list) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/himani931/DSA/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0138-copy-list-with-random-pointer](https://github.com/himani931/DSA/tree/master/0138-copy-list-with-random-pointer) |
+| [0148-sort-list](https://github.com/himani931/DSA/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/himani931/DSA/tree/master/0160-intersection-of-two-linked-lists) |
 ## Math
 |  |
@@ -228,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/himani931/DSA/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/himani931/DSA/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/himani931/DSA/tree/master/0075-sort-colors) |
+| [0148-sort-list](https://github.com/himani931/DSA/tree/master/0148-sort-list) |
 | [0217-contains-duplicate](https://github.com/himani931/DSA/tree/master/0217-contains-duplicate) |
 | [0354-russian-doll-envelopes](https://github.com/himani931/DSA/tree/master/0354-russian-doll-envelopes) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/himani931/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -250,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/himani931/DSA/tree/master/0027-remove-element) |
 | [0061-rotate-list](https://github.com/himani931/DSA/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/himani931/DSA/tree/master/0075-sort-colors) |
+| [0148-sort-list](https://github.com/himani931/DSA/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/himani931/DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/himani931/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0287-find-the-duplicate-number](https://github.com/himani931/DSA/tree/master/0287-find-the-duplicate-number) |
@@ -406,6 +409,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/himani931/DSA/tree/master/0004-median-of-two-sorted-arrays) |
 | [0053-maximum-subarray](https://github.com/himani931/DSA/tree/master/0053-maximum-subarray) |
+| [0148-sort-list](https://github.com/himani931/DSA/tree/master/0148-sort-list) |
 ## String
 |  |
 | ------- |
@@ -525,4 +529,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/himani931/DSA/tree/master/1143-longest-common-subsequence) |
+## Merge Sort
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/himani931/DSA/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
