@@ -562,4 +562,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/himani931/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/himani931/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/himani931/DSA/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
